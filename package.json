@@ -1,0 +1,13 @@
+{
+  "name": "mantaghe-atash-render-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket multiplayer server for Mantaghe Atash",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
